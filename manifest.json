@@ -1,0 +1,27 @@
+{
+  "name": "ガンバリスタンプ｜がんばりのスタンプカード",
+  "short_name": "ガンバリスタンプ",
+  "description": "カードの種類（例：宿題・音読・自主学習ノート）ごとに、マスの数・スタンプの絵・ごほうびの段階（10個でシール、20個で賞状 など）を決めます。名簿で生徒をえらんで（まとめて選択もOK）「スタンプ」→ カードにスタンプが押され、ごほうびの段階",
+  "id": "/ganbari-stamp/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#e11d48",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
